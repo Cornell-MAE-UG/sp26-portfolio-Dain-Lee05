@@ -1,8 +1,6 @@
 ---
 layout: project
 title: Boeing 737 MAX: Engineering Ethics and Public Safety
-description: Just a spaceship that I designed
-technologies: [SolidWorks, Machining]
 image: /assets/images/boeing.jpg
 ---
 
