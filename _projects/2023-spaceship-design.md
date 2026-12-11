@@ -1,6 +1,8 @@
 ---
 layout: project
 title: Boeing 737 MAX: Engineering Ethics and Public Safety
+description:
+technology:
 image: /assets/images/boeing.jpg
 ---
 
