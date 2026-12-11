@@ -4,7 +4,7 @@ title: Boeing 737 MAX
 image: /assets/images/boeing.jpg
 ---
 
-1. Background<br><br>
+<br>1. Background<br><br>
 The Boeing 737 MAX was developed to compete with Airbus's A320neo while maintaining similarities to previous 737 models. To accommodate larger engines, Boeing introduced the Maneuvering Characteristics Augmentation System (MCAS), an automated flight-control system designed to adjust the aircraft's stabilizer under certain flight conditions.
 However, MCAS became a central factor in two fatal accidents: Lion Air Flight 610 in October 2018 and Ethiopian Airlines Flight 302 in March 2019, resulting in 346 deaths. Investigations identified problems involving MCAS's reliance on a single angle-of-attack (AOA) sensor, repeated nose-down commands, and insufficient communication with pilots and regulators.
 Beyond the technical failures, these accidents raised broader ethical concerns about Boeing's commercial priorities, engineering judgment, organizational culture, and regulatory oversight.
