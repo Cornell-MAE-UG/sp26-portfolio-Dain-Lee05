@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Boeing 737 MAX
+title: MAE 4272 Wind Blade Design Project 
 image: /assets/images/windturbine.jpg
 ---
 
@@ -16,6 +16,9 @@ Maximum power rose with wind speed, from 0.072 W at 5 Hz to 1.198 W at 9 Hz (at 
 Some predictions did not hold. Power and Cp peaked at a TSR below 6 rather than in the intended 6-8 range, and the power-maximizing rotation rate differed from the predicted 1700 rpm. Because every sweep ended in stall while Cp was still increasing, the true peak was likely not captured. The power curves also showed an unexplained dip, which we hypothesize stems from steep variations in the airfoil's polar curves.
 <br><br>
 Future work should raise the pitch near the root so the angle of attack falls within 10-14°, consider an airfoil with gentler polar behavior, use finer brake-voltage steps to resolve the true peak, and repeat trials across a wider range of wind speeds to reduce error. Overall, the tapered, cambered NACA 6409 blade more than doubled the power coefficient of Blade 7 and withstood operational loads. Although the analytical model did not predict the optimal operating point, it served as a useful design guide, and further refinement could improve performance.
-
+<br><br><br><br>
+![Photo of old radio]({{ "/assets/images/CADwindblade.png" | relative_url }}){: .inline-image-c style="width: 250px"}
+![Photo of old radio]({{ "/assets/images/Cp.png" | relative_url }}){: .inline-image-c style="width: 250px"}
+![Photo of old radio]({{ "/assets/images/power.png" | relative_url }}){: .inline-image-c style="width: 250px"}
 
 
